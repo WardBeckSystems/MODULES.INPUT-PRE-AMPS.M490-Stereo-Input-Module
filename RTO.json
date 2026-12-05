@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M490D/M490D.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490D-Line-Input-Module/PINOUTS/M490D.rto144.json",
   "Modules/INPUT-PRE-AMPS/M490D/PINOUTS/1978 - M490D - pinout-490-04-005 (2).pdf",
   "Modules/INPUT-PRE-AMPS/M490D/PINOUTS/1978 - M490D - pinout-490-04-005.pdf",
   "Modules/INPUT-PRE-AMPS/M490D/SCHEMATICS/1978 - M490D - schem-490-02-005.pdf"
@@ -138,6 +138,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M490D/M490D.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490D-Line-Input-Module/PINOUTS/M490D.rto144.json"
  }
 }
