@@ -13,7 +13,7 @@ _WARD BECK All 5 M490 F/A Line modules in one lot._
 
 For sale 5 490 F and A series line modules modules if you own a Ward beck you know what these do.
 
-![M490 - Stereo Input Module - 25838881 - 01.jpg](<M490 - Stereo Input Module - 25838881 - 01.jpg>)
-![M490 - Stereo Input Module - 25838881 - 02.jpg](<M490 - Stereo Input Module - 25838881 - 02.jpg>)
-![M490 - Stereo Input Module - 25838881 - 03.jpg](<M490 - Stereo Input Module - 25838881 - 03.jpg>)
-![M490 - Stereo Input Module - 25838881 - 04.jpg](<M490 - Stereo Input Module - 25838881 - 04.jpg>)
+![M490 - Stereo Input Module - 25838881 - 01.jpg](<25838881 - 01.jpg>)
+![M490 - Stereo Input Module - 25838881 - 02.jpg](<25838881 - 02.jpg>)
+![M490 - Stereo Input Module - 25838881 - 03.jpg](<25838881 - 03.jpg>)
+![M490 - Stereo Input Module - 25838881 - 04.jpg](<25838881 - 04.jpg>)
